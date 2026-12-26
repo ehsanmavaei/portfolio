@@ -3,6 +3,7 @@ import { AboutExperience } from "@/components/sections/AboutExperience";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { Hero } from "@/components/sections/Hero";
 import { MavitoCaseStudy } from "@/components/sections/MavitoCaseStudy";
+import { SelectedProjects } from "@/components/sections/SelectedProjects";
 import { ServicesSection } from "@/components/sections/ServicesSection";
 import { SiteHeader } from "@/components/sections/SiteHeader";
 import { TechStack } from "@/components/sections/TechStack";
@@ -21,6 +22,7 @@ export function PortfolioPage({ locale, showPhoto }: PageContentProps) {
         <TechStack locale={locale} dict={dict} showPhoto={showPhoto} />
         <ServicesSection locale={locale} dict={dict} showPhoto={showPhoto} />
         <MavitoCaseStudy locale={locale} dict={dict} showPhoto={showPhoto} />
+        <SelectedProjects locale={locale} dict={dict} showPhoto={showPhoto} />
         <AboutExperience locale={locale} dict={dict} showPhoto={showPhoto} />
         <ContactSection locale={locale} dict={dict} showPhoto={showPhoto} />
       </main>

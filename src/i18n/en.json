@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Ehsan Mavaei | Founder & Full Stack Developer",
-    "description": "Full-stack developer and founder of Mavito (café & restaurant SaaS). React, Next.js, TypeScript, Node.js, MongoDB. Open to international full-time roles and freelance projects."
+    "description": "Full-stack developer and founder of Mavito (café & restaurant SaaS). React, Next.js, TypeScript, Node.js, MongoDB, PostgreSQL. Open to international full-time roles and freelance projects."
   },
   "nav": {
     "projects": "Projects",
@@ -30,7 +30,7 @@
   },
   "skills": {
     "heading": "Tech stack",
-    "intro": "Technologies I use to build and operate Mavito in production.",
+    "intro": "Technologies I use to build and operate production software.",
     "frontend": "Frontend",
     "backend": "Backend",
     "data": "Data",
@@ -60,6 +60,13 @@
     "openScreenshot": "Open screenshot",
     "lightboxClose": "Close image preview",
     "browserUrl": "mavito.ir"
+  },
+  "selectedProjects": {
+    "heading": "Selected projects",
+    "intro": "Other live work alongside Mavito: an open-source store assistant, an online clothing store, and a client portal.",
+    "visitLive": "View live",
+    "viewSource": "GitHub",
+    "sourcePrivate": "Source code is private."
   },
   "about": {
     "heading": "About"

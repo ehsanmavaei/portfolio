@@ -6,7 +6,8 @@ const focusRing =
   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 
 export function Hero({ locale, dict }: SectionProps) {
-  const [frontend, react, typescript, backend, database] = site.codeStack;
+  const [frontend, react, typescript, backend] = site.codeStack;
+  const database = site.techStack.data.join(" + ");
 
   return (
     <section
