@@ -22,21 +22,21 @@ export const site = {
     fa: "توسعه‌دهنده فول‌استک",
   },
   email: "ehsanmavaei@gmail.com",
-  github: "",
+  github: "https://github.com/ehsanmavaei",
   /** Set your LinkedIn profile URL to show the link in the hero, contact, and JSON-LD sameAs. */
   linkedin: "",
   /** Set your Medium profile URL for JSON-LD sameAs. */
   medium: "",
   instagram: "https://www.instagram.com/ehsancodes",
   instagramHandle: "@ehsancodes",
-  resumeUrl: "",
+  resumeUrl: "/Ehsan-Mavaei-CV.pdf",
   availability: {
     en: "Open to full-time roles and freelance work",
     fa: "آماده همکاری تمام‌وقت و پروژه‌ای",
   },
   heroPitch: {
-    en: "I build and run production software end to end—as founder and sole developer of Mavito, a café and restaurant management platform used by real venues in Iran. I work in React, Next.js, TypeScript, and Node.js with MongoDB, from product design through deployment and day-to-day operations.",
-    fa: "نرم‌افزار production را از طراحی تا استقرار و نگه‌داری می‌سازم؛ بنیان‌گذار و تنها توسعه‌دهنده ماویتو، پلتفرم مدیریت کافه و رستوران که مجموعه‌های واقعی در ایران از آن استفاده می‌کنند. با React، Next.js، TypeScript و Node.js و MongoDB کار می‌کنم.",
+    en: "I build and run production software end to end—as founder and sole developer of Mavito, a café and restaurant management platform used by real venues in Iran. I work in React, Next.js, TypeScript, and Node.js with MongoDB and PostgreSQL, from product design through deployment and day-to-day operations.",
+    fa: "نرم‌افزار production را از طراحی تا استقرار و نگه‌داری می‌سازم؛ بنیان‌گذار و تنها توسعه‌دهنده ماویتو، پلتفرم مدیریت کافه و رستوران که مجموعه‌های واقعی در ایران از آن استفاده می‌کنند. با React، Next.js، TypeScript و Node.js و MongoDB و PostgreSQL کار می‌کنم.",
   },
   contactSubjects: {
     fullTime: {
@@ -54,8 +54,8 @@ export const site = {
       fa: "احسان ماوایی | بنیان‌گذار و توسعه‌دهنده فول‌استک",
     },
     description: {
-      en: "Full-stack developer and founder of Mavito (café & restaurant SaaS). React, Next.js, TypeScript, Node.js, MongoDB. Open to international full-time roles and freelance projects.",
-      fa: "توسعه‌دهنده فول‌استک و بنیان‌گذار ماویتو (SaaS مدیریت کافه و رستوران). React، Next.js، TypeScript، Node.js، MongoDB. آماده همکاری تمام‌وقت بین‌المللی و پروژه فریلنس.",
+      en: "Full-stack developer and founder of Mavito (café & restaurant SaaS). React, Next.js, TypeScript, Node.js, MongoDB, PostgreSQL. Open to international full-time roles and freelance projects.",
+      fa: "توسعه‌دهنده فول‌استک و بنیان‌گذار ماویتو (SaaS مدیریت کافه و رستوران). React، Next.js، TypeScript، Node.js، MongoDB، PostgreSQL. آماده همکاری تمام‌وقت بین‌المللی و پروژه فریلنس.",
     },
     keywords: {
       en: [
@@ -68,6 +68,7 @@ export const site = {
         "TypeScript developer",
         "Node.js developer",
         "MongoDB",
+        "PostgreSQL",
         "freelance developer",
         "Mavito",
         "café restaurant software",
@@ -82,6 +83,7 @@ export const site = {
         "TypeScript",
         "Node.js",
         "MongoDB",
+        "PostgreSQL",
         "نرم‌افزار مدیریت کافه و رستوران",
         "ماویتو",
         "Mavito",
@@ -96,8 +98,8 @@ export const site = {
   techStack: {
     frontend: ["Next.js", "React", "TypeScript"] as const,
     backend: ["Node.js", "REST APIs"] as const,
-    data: ["MongoDB"] as const,
-    devops: ["production deployment", "hosting", "monitoring"] as const,
+    data: ["MongoDB", "PostgreSQL"] as const,
+    devops: ["Git", "production deployment", "hosting", "monitoring"] as const,
   },
   aboutParagraphs: {
     en: [
@@ -122,14 +124,14 @@ export const site = {
         "Full-stack web applications with React, Next.js, TypeScript, and Node.js",
         "Admin dashboards and internal tools for operations teams",
         "REST APIs and integration with third-party services",
-        "MongoDB-backed applications: modeling, queries, and migrations",
+        "MongoDB- and PostgreSQL-backed applications: modeling, queries, and migrations",
         "Improving and extending existing Next.js or Node.js codebases",
       ],
       fa: [
         "اپلیکیشن وب فول‌استک با React، Next.js، TypeScript و Node.js",
         "داشبورد مدیریتی و ابزار داخلی برای تیم عملیات",
         "REST API و یکپارچه‌سازی با سرویس‌های شخص ثالث",
-        "اپلیکیشن مبتنی بر MongoDB: مدل‌سازی، کوئری و مهاجرت",
+        "اپلیکیشن مبتنی بر MongoDB و PostgreSQL: مدل‌سازی، کوئری و مهاجرت",
         "بهبود و توسعه کدبیس موجود Next.js یا Node.js",
       ],
     },
@@ -263,6 +265,83 @@ export const site = {
       fa: "در کافه‌هایی مانند Café Team، Rosebud و Octave استفاده می‌شود.",
     },
   },
+  selectedProjects: [
+    {
+      id: "storehand",
+      name: {
+        en: "StoreHand — AI Store Assistant",
+        fa: "استورهند — دستیار هوشمند فروشگاه",
+      },
+      kind: {
+        en: "Open-source personal project",
+        fa: "پروژه شخصی متن‌باز",
+      },
+      liveUrl: "https://storehand.ehsanmavaei.ir",
+      githubUrl: "https://github.com/ehsanmavaei/storehand",
+      sourcePrivate: false,
+      stackTags: [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Better Auth",
+        "Vercel AI SDK",
+      ] as const,
+      summary: {
+        en: "Open-source AI store assistant built with Next.js, TypeScript, PostgreSQL (Neon), Drizzle ORM, Better Auth, and the Vercel AI SDK. Owners ask questions in plain English and review AI-prepared price, discount, and stock changes. Approval is enforced on the server in a database transaction with version checks and Undo, so the AI never writes directly to store data. Includes private one-click demo stores, AES-256-GCM encrypted user AI keys, CSV import/export, 57 unit/integration tests, 20 Playwright end-to-end tests, and a 42-case AI eval suite.",
+        fa: "دستیار هوشمند فروشگاه به‌صورت متن‌باز با Next.js، TypeScript، PostgreSQL (Neon)، Drizzle ORM، Better Auth و Vercel AI SDK. صاحب فروشگاه سؤال را به زبان ساده می‌پرسد و تغییرهای پیشنهادی قیمت، تخفیف و موجودی را بررسی و تأیید می‌کند. تأیید در سرور و داخل یک تراکنش پایگاه داده با بررسی نسخه و امکان Undo انجام می‌شود؛ بنابراین هوش مصنوعی هرگز مستقیم روی داده فروشگاه نمی‌نویسد. شامل فروشگاه دموی خصوصی با یک کلیک، کلیدهای هوش مصنوعی رمزنگاری‌شده با AES-256-GCM، ورود و خروج CSV، ۵۷ تست واحد و یکپارچه، ۲۰ تست سرتاسری Playwright و مجموعه ارزیابی ۴۲ موردی برای هوش مصنوعی.",
+      },
+    },
+    {
+      id: "nova-style",
+      name: {
+        en: "Nova Style — Online Clothing Store",
+        fa: "نوا استایل — فروشگاه آنلاین پوشاک",
+      },
+      kind: {
+        en: "Personal project",
+        fa: "پروژه شخصی",
+      },
+      liveUrl: "https://nova.ehsanmavaei.ir/",
+      githubUrl: "https://github.com/ehsanmavaei/nova-style",
+      sourcePrivate: false,
+      stackTags: [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Redis",
+      ] as const,
+      summary: {
+        en: "Full online store and admin panel built with Next.js, TypeScript, PostgreSQL, and Redis. Features stock control, staff permissions, English and Persian language switching, Zarinpal payments, signed webhooks with automatic retries, and automated tests.",
+        fa: "فروشگاه آنلاین کامل و پنل مدیریت با Next.js، TypeScript، PostgreSQL و Redis؛ شامل کنترل موجودی، سطح دسترسی کارکنان، تغییر زبان انگلیسی و فارسی، پرداخت زرین‌پال، وب‌هوک امضاشده با تلاش مجدد خودکار و تست‌های خودکار.",
+      },
+    },
+    {
+      id: "hub",
+      name: {
+        en: "Hub — Client Portal",
+        fa: "هاب — پورتال مشتریان",
+      },
+      kind: {
+        en: "Production client portal",
+        fa: "پورتال مشتریان در production",
+      },
+      liveUrl: "https://hub.ehsanmavaei.ir",
+      githubUrl: "",
+      sourcePrivate: true,
+      stackTags: [
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL",
+      ] as const,
+      summary: {
+        en: "Finished production client portal in English and Persian where clients follow projects, exchange messages, accept estimates, sign contracts, view invoices, and report bank transfers. Built with Next.js, TypeScript, Node.js (Fastify), and PostgreSQL.",
+        fa: "پورتال مشتریان آماده در production به انگلیسی و فارسی؛ مشتری پروژه را دنبال می‌کند، پیام رد و بدل می‌کند، پیش‌فاکتور را می‌پذیرد، قرارداد را امضا می‌کند، فاکتورها را می‌بیند و واریز بانکی را گزارش می‌دهد. ساخته‌شده با Next.js، TypeScript، Node.js (Fastify) و PostgreSQL.",
+      },
+    },
+  ],
 } as const;
 
 export function isFilled(value: string | undefined | null): value is string {

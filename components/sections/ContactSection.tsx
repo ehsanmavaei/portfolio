@@ -44,6 +44,16 @@ export function ContactSection({ locale, dict }: SectionProps) {
             >
               {dict.contact.freelanceButton}
             </a>
+            {isFilled(site.resumeUrl) ? (
+              <a
+                href={site.resumeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`inline-flex min-h-11 w-full items-center justify-center rounded-[8px] border border-[#475467] px-6 text-sm font-semibold text-white hover:border-white ${focusRing}`}
+              >
+                {dict.nav.resume}
+              </a>
+            ) : null}
           </div>
           {isFilled(site.instagram) ? (
             <div className="mt-6 flex flex-wrap items-center justify-center gap-4">

@@ -3,6 +3,7 @@ import {
   absoluteUrl,
   getKnowsAbout,
   getPersonSameAs,
+  isFilled,
   site,
   siteUrl,
 } from "@/config/site";
@@ -36,6 +37,7 @@ export function buildStructuredDataGraph(
       url: site.mavito.liveUrl,
     },
     sameAs: getPersonSameAs(),
+    knowsAbout: getKnowsAbout(),
   };
 
   const website = {
@@ -45,22 +47,37 @@ export function buildStructuredDataGraph(
     inLanguage: locale === "fa" ? "fa-IR" : "en-US",
   };
 
+  const creator = {
+    "@type": "Person",
+    name: site.name[locale],
+    url: pageUrl,
+  };
+
   const mavitoApp = {
     "@type": "SoftwareApplication",
     name: site.mavito.name[locale],
     applicationCategory: "BusinessApplication",
     url: site.mavito.liveUrl,
     operatingSystem: "Web",
-    creator: {
-      "@type": "Person",
-      name: site.name[locale],
-      url: pageUrl,
-    },
+    creator,
   };
+
+  const selectedApps = site.selectedProjects.map((project) => ({
+    "@type": "SoftwareApplication",
+    name: project.name[locale],
+    applicationCategory: "BusinessApplication",
+    description: project.summary[locale],
+    url: project.liveUrl,
+    operatingSystem: "Web",
+    creator,
+    ...(isFilled(project.githubUrl)
+      ? { sameAs: project.githubUrl, codeRepository: project.githubUrl }
+      : {}),
+  }));
 
   return {
     "@context": "https://schema.org",
-    "@graph": [person, website, mavitoApp],
+    "@graph": [person, website, mavitoApp, ...selectedApps],
   };
 }
 
