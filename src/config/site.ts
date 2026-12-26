@@ -341,6 +341,33 @@ export const site = {
         fa: "پورتال مشتریان آماده در production به انگلیسی و فارسی؛ مشتری پروژه را دنبال می‌کند، پیام رد و بدل می‌کند، پیش‌فاکتور را می‌پذیرد، قرارداد را امضا می‌کند، فاکتورها را می‌بیند و واریز بانکی را گزارش می‌دهد. ساخته‌شده با Next.js، TypeScript، Node.js (Fastify) و PostgreSQL.",
       },
     },
+    {
+      id: "pumpaj",
+      name: {
+        en: "Pumpaj Kermanshah Co — Bilingual Industrial Platform & Admin Portal",
+        fa: "پمپاژ کرمانشاه — پلتفرم صنعتی دوزبانه و پنل مدیریت",
+      },
+      kind: {
+        en: "Client demo",
+        fa: "دموی مشتری",
+      },
+      liveUrl: "https://pumpaj-wheat.vercel.app",
+      githubUrl: "",
+      sourcePrivate: true,
+      stackTags: [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Drizzle ORM",
+        "Neon PostgreSQL",
+        "S3-compatible object storage (SeaweedFS)",
+        "Framer Motion",
+      ] as const,
+      summary: {
+        en: "Bilingual (Persian RTL and English LTR) industrial web platform and visual CMS for an API 610 centrifugal pump and control valve manufacturer, with a product catalog and technical specs, a news and updates feed, and a customer inquiry inbox. Private admin portal with custom session auth and instant keyword search across contracts, customers, technical notes, and attached photos and documents. Shareable bilingual digital brochures with web spec pages, optional PDF downloads, auto-generated QR codes, and Open Graph link previews.",
+        fa: "پلتفرم وب صنعتی دوزبانه (فارسی راست‌به‌چپ و انگلیسی چپ‌به‌راست) و CMS بصری برای سازنده پمپ سانتریفیوژ API 610 و شیر کنترل؛ شامل کاتالوگ محصول با مشخصات فنی، خوراک اخبار و به‌روزرسانی‌ها و صندوق استعلام مشتری. پنل مدیریت خصوصی با احراز هویت نشست سفارشی و جست‌وجوی فوری کلیدواژه در قراردادها، مشتریان، یادداشت‌های فنی و عکس‌ها و اسناد پیوست. بروشور دیجیتال دوزبانه قابل اشتراک با صفحه مشخصات وب، دانلود اختیاری PDF، کد QR خودکار و پیش‌نمایش لینک Open Graph.",
+      },
+    },
   ],
 } as const;
 
