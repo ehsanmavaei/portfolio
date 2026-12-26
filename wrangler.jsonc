@@ -4,5 +4,6 @@
   "workers_dev": false,
   "assets": {
     "directory": "./out"
-  }
+  },
+  "previews": {}
 }
