@@ -45,6 +45,15 @@ export function Hero({ locale, dict }: SectionProps) {
             >
               {dict.hero.getInTouch}
             </a>
+            {isFilled(site.resumeUrl) ? (
+              <a
+                href={site.resumeUrl}
+                download="Ehsan-Mavaei-CV.pdf"
+                className={`inline-flex min-h-11 w-full items-center justify-center rounded-[8px] border border-accent bg-card-bg px-5 text-sm font-semibold text-accent transition-colors hover:bg-accent hover:text-white sm:w-auto ${focusRing}`}
+              >
+                {dict.hero.downloadCv}
+              </a>
+            ) : null}
           </div>
           <ul className="mt-6 flex min-w-0 flex-wrap gap-x-4 gap-y-2 text-sm">
             {isFilled(site.github) ? (

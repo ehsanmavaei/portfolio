@@ -22,6 +22,7 @@
   "hero": {
     "viewWork": "View my work",
     "getInTouch": "Get in touch",
+    "downloadCv": "Download CV",
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "instagram": "Instagram",
@@ -63,10 +64,15 @@
   },
   "selectedProjects": {
     "heading": "Selected projects",
-    "intro": "Other live work alongside Mavito: an open-source store assistant, an online clothing store, and a client portal.",
+    "intro": "Other live work alongside Mavito: an open-source store assistant, an online clothing store, a client portal, and a bilingual industrial platform.",
     "visitLive": "View live",
+    "tryDemo": "Try the demo",
     "viewSource": "GitHub",
-    "sourcePrivate": "Source code is private."
+    "sourcePrivate": "Source code is private.",
+    "problem": "Problem",
+    "role": "My role",
+    "stack": "Stack",
+    "result": "Result"
   },
   "about": {
     "heading": "About"

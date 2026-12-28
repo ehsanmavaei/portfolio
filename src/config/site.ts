@@ -142,8 +142,14 @@ export const site = {
       fa: "بنیان‌گذار و توسعه‌دهنده فول‌استک",
     },
     company: { en: "Mavito", fa: "ماویتو" },
-    startDate: "",
-    endDate: "",
+    startDate: {
+      en: "December 2025",
+      fa: "دسامبر ۲۰۲۵",
+    },
+    endDate: {
+      en: "Present",
+      fa: "اکنون",
+    },
     description: {
       en: "Sole builder of a multi-module SaaS used in production: digital menu, ordering, kitchen display, inventory, finance, and staff permissions.",
       fa: "تنها سازنده SaaS چندماژوله در production: منوی دیجیتال، سفارش‌گیری، KDS، انبار، مالی و دسترسی پرسنل.",
@@ -276,9 +282,22 @@ export const site = {
         en: "Open-source personal project",
         fa: "پروژه شخصی متن‌باز",
       },
-      liveUrl: "https://storehand.ehsanmavaei.ir",
+      liveUrl: {
+        en: "https://storehand.ehsanmavaei.ir",
+        fa: "https://storehand.ehsanmavaei.ir",
+      },
+      liveCta: "tryDemo",
       githubUrl: "https://github.com/ehsanmavaei/storehand",
       sourcePrivate: false,
+      image: {
+        src: "/images/projects/storehand.webp",
+        width: 1200,
+        height: 627,
+        alt: {
+          en: "StoreHand demo screen where a store owner asks about stock, sales, and orders in plain English",
+          fa: "صفحه دموی استورهند که صاحب فروشگاه درباره موجودی، فروش و سفارش به زبان ساده سؤال می‌پرسد",
+        },
+      },
       stackTags: [
         "Next.js",
         "TypeScript",
@@ -287,9 +306,17 @@ export const site = {
         "Better Auth",
         "Vercel AI SDK",
       ] as const,
-      summary: {
-        en: "Open-source AI store assistant built with Next.js, TypeScript, PostgreSQL (Neon), Drizzle ORM, Better Auth, and the Vercel AI SDK. Owners ask questions in plain English and review AI-prepared price, discount, and stock changes. Approval is enforced on the server in a database transaction with version checks and Undo, so the AI never writes directly to store data. Includes private one-click demo stores, AES-256-GCM encrypted user AI keys, CSV import/export, 57 unit/integration tests, 20 Playwright end-to-end tests, and a 42-case AI eval suite.",
-        fa: "دستیار هوشمند فروشگاه به‌صورت متن‌باز با Next.js، TypeScript، PostgreSQL (Neon)، Drizzle ORM، Better Auth و Vercel AI SDK. صاحب فروشگاه سؤال را به زبان ساده می‌پرسد و تغییرهای پیشنهادی قیمت، تخفیف و موجودی را بررسی و تأیید می‌کند. تأیید در سرور و داخل یک تراکنش پایگاه داده با بررسی نسخه و امکان Undo انجام می‌شود؛ بنابراین هوش مصنوعی هرگز مستقیم روی داده فروشگاه نمی‌نویسد. شامل فروشگاه دموی خصوصی با یک کلیک، کلیدهای هوش مصنوعی رمزنگاری‌شده با AES-256-GCM، ورود و خروج CSV، ۵۷ تست واحد و یکپارچه، ۲۰ تست سرتاسری Playwright و مجموعه ارزیابی ۴۲ موردی برای هوش مصنوعی.",
+      problem: {
+        en: "Store owners need to ask about stock, sales, and orders in plain English and approve any price, discount, or stock change.",
+        fa: "صاحب فروشگاه باید درباره موجودی، فروش و سفارش به زبان ساده بپرسد و هر تغییر قیمت، تخفیف یا موجودی را تأیید کند.",
+      },
+      role: {
+        en: "Built the open-source AI store assistant, including private one-click demo stores.",
+        fa: "دستیار هوشمند متن‌باز فروشگاه را ساختم، از جمله فروشگاه دموی خصوصی با یک کلیک.",
+      },
+      result: {
+        en: "Approval is enforced on the server with version checks and Undo, so the AI never writes directly to store data.",
+        fa: "تأیید در سرور با بررسی نسخه و Undo انجام می‌شود؛ بنابراین هوش مصنوعی هرگز مستقیم روی داده فروشگاه نمی‌نویسد.",
       },
     },
     {
@@ -302,18 +329,39 @@ export const site = {
         en: "Personal project",
         fa: "پروژه شخصی",
       },
-      liveUrl: "https://nova.ehsanmavaei.ir/",
+      liveUrl: {
+        en: "https://nova.ehsanmavaei.ir/en",
+        fa: "https://nova.ehsanmavaei.ir/fa",
+      },
+      liveCta: "visitLive",
       githubUrl: "https://github.com/ehsanmavaei/nova-style",
       sourcePrivate: false,
+      image: {
+        src: "/images/projects/nova-style.webp",
+        width: 1200,
+        height: 627,
+        alt: {
+          en: "Nova Style online clothing store homepage with Persian storefront and category tiles",
+          fa: "صفحه اصلی فروشگاه آنلاین پوشاک نوا استایل با ویترین فارسی و دسته‌بندی‌ها",
+        },
+      },
       stackTags: [
         "Next.js",
         "TypeScript",
         "PostgreSQL",
         "Redis",
       ] as const,
-      summary: {
-        en: "Full online store and admin panel built with Next.js, TypeScript, PostgreSQL, and Redis. Features stock control, staff permissions, English and Persian language switching, Zarinpal payments, signed webhooks with automatic retries, and automated tests.",
-        fa: "فروشگاه آنلاین کامل و پنل مدیریت با Next.js، TypeScript، PostgreSQL و Redis؛ شامل کنترل موجودی، سطح دسترسی کارکنان، تغییر زبان انگلیسی و فارسی، پرداخت زرین‌پال، وب‌هوک امضاشده با تلاش مجدد خودکار و تست‌های خودکار.",
+      problem: {
+        en: "An online clothing store needs stock control, staff permissions, and reliable payment handling.",
+        fa: "فروشگاه آنلاین پوشاک به کنترل موجودی، سطح دسترسی کارکنان و پرداخت قابل اتکا نیاز دارد.",
+      },
+      role: {
+        en: "Built the full online store and admin panel.",
+        fa: "فروشگاه آنلاین کامل و پنل مدیریت را ساختم.",
+      },
+      result: {
+        en: "English and Persian storefront with Zarinpal payments, signed webhooks with automatic retries, and automated tests.",
+        fa: "ویترین انگلیسی و فارسی با پرداخت زرین‌پال، وب‌هوک امضاشده با تلاش مجدد خودکار و تست‌های خودکار.",
       },
     },
     {
@@ -326,9 +374,26 @@ export const site = {
         en: "Production client portal",
         fa: "پورتال مشتریان در production",
       },
-      liveUrl: "https://hub.ehsanmavaei.ir",
+      liveUrl: {
+        en: "https://hub.ehsanmavaei.ir",
+        fa: "https://hub.ehsanmavaei.ir",
+      },
+      liveCta: "visitLive",
       githubUrl: "",
       sourcePrivate: true,
+      loginNote: {
+        en: "The live link opens on a login page because Hub is a private client portal.",
+        fa: "لینک زنده صفحه ورود را باز می‌کند، چون هاب یک پورتال خصوصی مشتریان است.",
+      },
+      image: {
+        src: "/images/projects/hub.webp",
+        width: 1200,
+        height: 627,
+        alt: {
+          en: "Hub client portal sign-in screen for accessing projects, files, and invoices",
+          fa: "صفحه ورود پورتال مشتریان هاب برای دسترسی به پروژه‌ها، فایل‌ها و فاکتورها",
+        },
+      },
       stackTags: [
         "Next.js",
         "TypeScript",
@@ -336,9 +401,65 @@ export const site = {
         "Fastify",
         "PostgreSQL",
       ] as const,
-      summary: {
-        en: "Finished production client portal in English and Persian where clients follow projects, exchange messages, accept estimates, sign contracts, view invoices, and report bank transfers. Built with Next.js, TypeScript, Node.js (Fastify), and PostgreSQL.",
-        fa: "پورتال مشتریان آماده در production به انگلیسی و فارسی؛ مشتری پروژه را دنبال می‌کند، پیام رد و بدل می‌کند، پیش‌فاکتور را می‌پذیرد، قرارداد را امضا می‌کند، فاکتورها را می‌بیند و واریز بانکی را گزارش می‌دهد. ساخته‌شده با Next.js، TypeScript، Node.js (Fastify) و PostgreSQL.",
+      problem: {
+        en: "Clients need one place to follow projects, exchange messages, accept estimates, sign contracts, view invoices, and report bank transfers.",
+        fa: "مشتری به یک جا برای دنبال کردن پروژه، پیام، پذیرش پیش‌فاکتور، امضای قرارداد، دیدن فاکتور و گزارش واریز بانکی نیاز دارد.",
+      },
+      role: {
+        en: "Built the finished bilingual client portal.",
+        fa: "پورتال مشتریان دوزبانهٔ آماده را ساختم.",
+      },
+      result: {
+        en: "Finished production client portal in English and Persian.",
+        fa: "پورتال مشتریان آماده در production به انگلیسی و فارسی.",
+      },
+    },
+    {
+      id: "pumpaj",
+      name: {
+        en: "Pumpaj Kermanshah Co — Bilingual Industrial Platform & Admin Portal",
+        fa: "پمپاژ کرمانشاه — پلتفرم صنعتی دوزبانه و پنل مدیریت",
+      },
+      kind: {
+        en: "Client demo",
+        fa: "دموی مشتری",
+      },
+      liveUrl: {
+        en: "https://pumpaj.ir",
+        fa: "https://pumpaj.ir",
+      },
+      liveCta: "visitLive",
+      githubUrl: "",
+      sourcePrivate: true,
+      image: {
+        src: "/images/projects/pumpaj.webp",
+        width: 1200,
+        height: 627,
+        alt: {
+          en: "Pumpaj Kermanshah Co bilingual industrial homepage for API 610 pumps and control valves",
+          fa: "صفحه اصلی دوزبانه پمپاژ کرمانشاه برای پمپ‌های API 610 و شیر کنترل",
+        },
+      },
+      stackTags: [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Drizzle ORM",
+        "Neon PostgreSQL",
+        "S3-compatible object storage (SeaweedFS)",
+        "Framer Motion",
+      ] as const,
+      problem: {
+        en: "An API 610 centrifugal pump and control valve manufacturer needs a bilingual catalog, news feed, and customer inquiry inbox.",
+        fa: "سازنده پمپ سانتریفیوژ API 610 و شیر کنترل به کاتالوگ دوزبانه، خوراک اخبار و صندوق استعلام مشتری نیاز دارد.",
+      },
+      role: {
+        en: "Built the bilingual industrial web platform, visual CMS, and private admin portal.",
+        fa: "پلتفرم وب صنعتی دوزبانه، CMS بصری و پنل مدیریت خصوصی را ساختم.",
+      },
+      result: {
+        en: "Shareable bilingual digital brochures with web spec pages, optional PDF downloads, QR codes, and Open Graph previews.",
+        fa: "بروشور دیجیتال دوزبانه قابل اشتراک با صفحه مشخصات وب، دانلود اختیاری PDF، کد QR و پیش‌نمایش Open Graph.",
       },
     },
   ],
@@ -346,6 +467,25 @@ export const site = {
 
 export function isFilled(value: string | undefined | null): value is string {
   return typeof value === "string" && value.trim().length > 0;
+}
+
+export function getProjectLiveUrl(
+  project: (typeof site.selectedProjects)[number],
+  locale: Locale,
+): string {
+  return project.liveUrl[locale];
+}
+
+export function getProjectSummary(
+  project: (typeof site.selectedProjects)[number],
+  locale: Locale,
+): string {
+  return [
+    project.problem[locale],
+    project.role[locale],
+    project.stackTags.join(", "),
+    project.result[locale],
+  ].join(" ");
 }
 
 export function getKnowsAbout(): string[] {

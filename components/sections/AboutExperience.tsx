@@ -5,8 +5,9 @@ import { isFilled, site } from "@/config/site";
 
 export function AboutExperience({ locale, dict, showPhoto }: SectionProps) {
   const entry = site.experience;
-  const showDates =
-    isFilled(entry.startDate) || isFilled(entry.endDate);
+  const startDate = entry.startDate[locale];
+  const endDate = entry.endDate[locale];
+  const showDates = isFilled(startDate) || isFilled(endDate);
 
   return (
     <div className="w-full max-w-full min-w-0 border-t border-border bg-card-bg">
@@ -56,12 +57,13 @@ export function AboutExperience({ locale, dict, showPhoto }: SectionProps) {
                   aria-hidden="true"
                 />
                 {showDates ? (
-                  <p className="font-mono text-sm text-text-muted" dir="ltr">
-                    {entry.startDate}
-                    {isFilled(entry.startDate) && isFilled(entry.endDate)
-                      ? " — "
-                      : ""}
-                    {entry.endDate}
+                  <p
+                    className="font-mono text-sm text-text-muted"
+                    dir={locale === "en" ? "ltr" : undefined}
+                  >
+                    {startDate}
+                    {isFilled(startDate) && isFilled(endDate) ? " – " : ""}
+                    {endDate}
                   </p>
                 ) : null}
                 <h3 className="mt-1 text-base font-bold text-text">
