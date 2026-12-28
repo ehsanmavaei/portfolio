@@ -351,7 +351,7 @@ export const site = {
         en: "Client demo",
         fa: "دموی مشتری",
       },
-      liveUrl: "https://pumpaj-wheat.vercel.app",
+      liveUrl: "https://pumpaj.ir",
       githubUrl: "",
       sourcePrivate: true,
       stackTags: [
