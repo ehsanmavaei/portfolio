@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getSiteOrigin, locales } from "@/config/site";
 import { localeAlternates } from "@/lib/structured-data";
+import { landingPath, landingSlugs } from "@/seo/landing";
 
 export const dynamic = "force-static";
 
@@ -9,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
   const languages = localeAlternates();
 
-  return locales.map((locale) => ({
+  const portfolioEntries = locales.map((locale) => ({
     url: `${origin}/${locale}/`,
     lastModified,
     changeFrequency: "monthly" as const,
@@ -18,4 +19,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       languages,
     },
   }));
+
+  const landingEntries = landingSlugs.map((slug) => ({
+    url: `${origin}${landingPath(slug)}`,
+    lastModified,
+    changeFrequency: "monthly" as const,
+    priority: slug === "services" ? 0.8 : 0.7,
+  }));
+
+  return [...portfolioEntries, ...landingEntries];
 }
