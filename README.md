@@ -1,6 +1,10 @@
 # Ehsan Mavaei — Portfolio
 
+Personal portfolio in English and Persian, built with Next.js and exported as a static site.
+
 Bilingual (English `/en/` and Persian `/fa/`) portfolio for Ehsan Mavaei. It is a Next.js static export deployed to Cloudflare Workers with Wrangler.
+
+![English homepage](docs/homepage-en.webp)
 
 Live site: [https://ehsanmavaei.ir](https://ehsanmavaei.ir)
 
